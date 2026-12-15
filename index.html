@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md. Piash Ahamed | Portfolio</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #2563eb;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #e2e8f0;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        
+        /* Header & Hero */
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 3.5rem 1.5rem;
+            text-align: center;
+        }
+        header h1 { font-size: 2.5rem; margin-bottom: 0.4rem; }
+        header p.subtitle { font-size: 1.15rem; opacity: 0.9; margin-bottom: 1.2rem; }
+        .contact-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            font-size: 0.95rem;
+        }
+        .contact-bar a, .contact-bar span {
+            color: white;
+            text-decoration: none;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 0.4rem 0.9rem;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+        .contact-bar a:hover { background: rgba(255, 255, 255, 0.3); }
+
+        /* Container & Sections */
+        .container { max-width: 960px; margin: 2rem auto; padding: 0 1.2rem; }
+        section {
+            background: var(--card);
+            padding: 1.8rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            margin-bottom: 1.8rem;
+            border: 1px solid var(--border);
+        }
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--secondary);
+            display: inline-block;
+            padding-bottom: 0.3rem;
+            margin-bottom: 1.2rem;
+            font-size: 1.4rem;
+        }
+
+        /* Grid Layouts */
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; }
+        
+        /* Skills Tags */
+        .skill-group { margin-bottom: 1rem; }
+        .skill-group h3 { font-size: 1rem; color: var(--muted); margin-bottom: 0.5rem; }
+        .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .tag {
+            background: #eff6ff;
+            color: var(--primary);
+            padding: 0.35rem 0.8rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            border: 1px solid #bfdbfe;
+        }
+
+        /* Education Table */
+        table { width: 100%; border-collapse: collapse; margin-top: 0.5rem; }
+        th, td { padding: 0.75rem; text-align: left; border-bottom: 1px solid var(--border); }
+        th { background-color: #f1f5f9; color: var(--primary); }
+
+        /* Cards for Experience & Projects */
+        .item-box {
+            border-left: 4px solid var(--secondary);
+            padding-left: 1rem;
+            margin-bottom: 1.2rem;
+        }
+        .item-box h3 { font-size: 1.1rem; color: var(--text); }
+        .item-box .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 0.3rem; }
+        ul.clean-list { padding-left: 1.2rem; }
+        ul.clean-list li { margin-bottom: 0.4rem; }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.9rem; }
+            table { font-size: 0.85rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Md. Piash Ahamed</h1>
+        <p class="subtitle">Computer Science & Engineering Graduate | Software Developer</p>
+        <div class="contact-bar">
+            <span>📍 Khilkhet, Dhaka-1229, Bangladesh</span>
+            <a href="tel:+8801623631169">📞 01623631169</a>
+            <a href="mailto:piash.nub.bd@gmail.com">✉️ piash.nub.bd@gmail.com</a>
+            <a href="https://www.linkedin.com/in/Piash-official" target="_blank">🔗 LinkedIn</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Career Objective -->
+        <section>
+            <h2>Career Objective</h2>
+            <p>A motivated and enthusiastic CSE graduate seeking an entry-level position in a progressive organization where I can apply my technical knowledge, develop practical skills, learn emerging technologies, and contribute effectively to organizational goals.</p>
+        </section>
+
+        <!-- Experience -->
+        <section>
+            <h2>Job Experience</h2>
+            <div class="item-box">
+                <h3>Junior Software Developer (Intern)</h3>
+                <div class="meta"><strong>ITED Technologies Ltd.</strong> | Dhaka, Bangladesh | May 2025 – December 2025</div>
+                <p>Gained hands-on industry experience in software development, coding workflows, and collaborative project execution.</p>
+            </div>
+        </section>
+
+        <!-- Technical & Soft Skills -->
+        <section>
+            <h2>Skills & Tools</h2>
+            <div class="grid-2">
+                <div>
+                    <div class="skill-group">
+                        <h3>Programming & Core</h3>
+                        <div class="tags">
+                            <span class="tag">C</span>
+                            <span class="tag">C++</span>
+                            <span class="tag">Java</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Data Structures & Algorithms</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Web Technologies</h3>
+                        <div class="tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Tools & OS</h3>
+                        <div class="tags">
+                            <span class="tag">VS Code</span>
+                            <span class="tag">Git & GitHub</span>
+                            <span class="tag">Postman</span>
+                            <span class="tag">MySQL Workbench</span>
+                            <span class="tag">Windows</span>
+                            <span class="tag">Linux</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="skill-group">
+                        <h3>Soft Skills</h3>
+                        <div class="tags">
+                            <span class="tag">Leadership</span>
+                            <span class="tag">Communication</span>
+                            <span class="tag">Public Speaking</span>
+                            <span class="tag">Team Work</span>
+                            <span class="tag">Time Management</span>
+                            <span class="tag">Critical Thinking</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Languages</h3>
+                        <div class="tags">
+                            <span class="tag">Bangla (Native)</span>
+                            <span class="tag">English (Fluent)</span>
+                            <span class="tag">Hindi (Fluent)</span>
+                            <span class="tag">German (Basic)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academic Projects -->
+        <section>
+            <h2>Academic Projects</h2>
+            <ul class="clean-list">
+                <li><strong>E-Commerce Website:</strong> Developed a functional web-based e-commerce platform using core web technologies.</li>
+                <li><strong>Implementation of Data Structures:</strong> Built core data structure modules and algorithms from scratch.</li>
+                <li><strong>Basic Programming & Problem-Solving Programs:</strong> Created multiple console applications and algorithmic solutions using C.</li>
+            </ul>
+        </section>
+
+        <!-- Education -->
+        <section>
+            <h2>Educational Qualification</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Degree</th>
+                        <th>Institution</th>
+                        <th>Department / Group</th>
+                        <th>Passing Year</th>
+                        <th>Result</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>M.Sc</strong></td>
+                        <td>Northern University Bangladesh (NUB)</td>
+                        <td>CSE</td>
+                        <td>2026</td>
+                        <td>4.00</td>
+                    </tr>
+                    <tr>
+                        <td><strong>B.Sc</strong></td>
+                        <td>Northern University Bangladesh (NUB)</td>
+                        <td>CSE</td>
+                        <td>2024</td>
+                        <td>3.50</td>
+                    </tr>
+                    <tr>
+                        <td><strong>HSC</strong></td>
+                        <td>S.A.M.A.T.C</td>
+                        <td>Science</td>
+                        <td>2020</td>
+                        <td>4.00</td>
+                    </tr>
+                    <tr>
+                        <td><strong>SSC</strong></td>
+                        <td>Chandidwar High School</td>
+                        <td>Science</td>
+                        <td>2018</td>
+                        <td>4.78</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Extra-Curricular Activities -->
+        <section>
+            <h2>Extra-Curricular Activities</h2>
+            <ul class="clean-list">
+                <li>Member, Programming Club, Northern University Bangladesh (2022 – 2023).</li>
+                <li>Volunteer, IT Support Team, University Annual Tech Fest (2022).</li>
+                <li>Active participant in university programming contests, tech seminars, and student community activities.</li>
+                <li>Regular practitioner of problem-solving and self-learning through online coding platforms.</li>
+            </ul>
+        </section>
+
+        <!-- Personal Info & References -->
+        <section>
+            <h2>Personal Details & References</h2>
+            <div class="grid-2">
+                <div>
+                    <h3 style="margin-bottom: 0.5rem; color: var(--primary);">Personal Information</h3>
+                    <p><strong>Father's Name:</strong> Md. Deluwar Hossan</p>
+                    <p><strong>Mother's Name:</strong> Taslima Aktar</p>
+                    <p><strong>Date of Birth:</strong> 10 May 2007</p>
+                    <p><strong>Nationality:</strong> Bangladeshi</p>
+                    <p><strong>Permanent Address:</strong> Jethuamura, Kasba, Brahmanbaria, Bangladesh</p>
+                </div>
+                <div>
+                    <h3 style="margin-bottom: 0.5rem; color: var(--primary);">References</h3>
+                    <div style="margin-bottom: 0.8rem;">
+                        <strong>Samsuddoha Alam</strong><br>
+                        Associate Professor & Coordinator, Dept. of CSE, NUB<br>
+                        📞 01626-453189 | ✉️ msdoha.nub@yahoo.com
+                    </div>
+                    <div>
+                        <strong>Rakibul Hasan</strong><br>
+                        Lecturer, Dept. of CSE, NUB<br>
+                        📞 01645-864560 | ✉️ rakibul.hasan0610@gmail.com
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 Md. Piash Ahamed. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
